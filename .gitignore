@@ -1,0 +1,7 @@
+work/
+datasets/
+runs/
+subsets/
+*.pt
+*.cache
+.ipynb_checkpoints/
