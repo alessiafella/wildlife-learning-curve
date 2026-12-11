@@ -1,5 +1,7 @@
 # How Much Data Does a Small Detector Need?
 
+🇮🇹 [Leggi in italiano](README.it)
+
 A learning-curve experiment with YOLO11n on the public African Wildlife dataset. I trained the same small detector on 16, 32, 64 … up to 1,027 images and measured how the gap between training score and test score (overfitting) closes as data grows
 
 The point of this repo is the method (one variable at a time, a fixed test set, several seeds, a hypothesis written down before running) and what the numbers say, not a finished wildlife detector
